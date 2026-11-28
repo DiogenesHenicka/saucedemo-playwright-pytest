@@ -19,6 +19,17 @@ def configure_test_id(playwright: Playwright):
 
 
 @pytest.fixture(scope="session")
+def browser_context_args(browser_context_args):
+    # Viewport e vídeo em HD (o padrão do vídeo é 800x450, pequeno para demonstração).
+    # O vídeo só é gravado quando se usa --video on / retain-on-failure.
+    return {
+        **browser_context_args,
+        "viewport": {"width": 1280, "height": 720},
+        "record_video_size": {"width": 1280, "height": 720},
+    }
+
+
+@pytest.fixture(scope="session")
 def users():
     return load_json("users.json")
 

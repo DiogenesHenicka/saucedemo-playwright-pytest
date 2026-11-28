@@ -5,6 +5,14 @@
 Projeto de portfólio de **QA / automação de testes de UI** contra o site de demonstração
 [saucedemo.com](https://www.saucedemo.com), escrito em Python com Playwright e pytest.
 
+## 🎬 Demonstração
+
+Teste de compra completa rodando sozinho (login → produtos → carrinho → checkout → pedido confirmado):
+
+![Demonstração do teste de checkout](docs/img/demo-checkout.gif)
+
+[▶️ Ver em MP4](docs/videos/checkout-completo.mp4)
+
 ## 🎯 Objetivo
 
 Demonstrar boas práticas de automação de testes web:
@@ -55,6 +63,14 @@ pytest --browser firefox           # outro browser (instale antes com playwright
 pytest tests/test_login.py         # apenas um arquivo
 pytest -k "ordenacao"              # filtrar por nome do teste
 ```
+
+### Gravando vídeos dos testes
+
+```bash
+pytest -m smoke --video on --slowmo 600 --output demo-videos
+```
+
+Cada teste gera um `video.webm` (1280x720) em `demo-videos/<teste>/`.
 
 ## 🏷️ Rodando por marcador
 
