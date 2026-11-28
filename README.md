@@ -1,6 +1,6 @@
 # Automação de Testes E2E — SauceDemo
 
-![CI](https://github.com/<seu-usuario>/<seu-repo>/actions/workflows/tests.yml/badge.svg)
+![CI](https://github.com/DiogenesHenicka/saucedemo-playwright-pytest/actions/workflows/tests.yml/badge.svg)
 
 Projeto de portfólio de **QA / automação de testes de UI** contra o site de demonstração
 [saucedemo.com](https://www.saucedemo.com), escrito em Python com Playwright e pytest.
