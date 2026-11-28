@@ -1,0 +1,35 @@
+{
+  "valid": {"username": "standard_user", "password": "secret_sauce"},
+  "invalid_logins": [
+    {
+      "id": "usuario_bloqueado",
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "error": "Epic sadface: Sorry, this user has been locked out."
+    },
+    {
+      "id": "senha_invalida",
+      "username": "standard_user",
+      "password": "senha_errada",
+      "error": "Epic sadface: Username and password do not match any user in this service"
+    },
+    {
+      "id": "usuario_inexistente",
+      "username": "usuario_fake",
+      "password": "secret_sauce",
+      "error": "Epic sadface: Username and password do not match any user in this service"
+    },
+    {
+      "id": "campos_vazios",
+      "username": "",
+      "password": "",
+      "error": "Epic sadface: Username is required"
+    },
+    {
+      "id": "senha_vazia",
+      "username": "standard_user",
+      "password": "",
+      "error": "Epic sadface: Password is required"
+    }
+  ]
+}
